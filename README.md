@@ -24,8 +24,8 @@ A mesmerizing WebGL-based geometric animation project built with React, Three.js
 1. Clone the repository:
 
 ```bash
-git clone <your-repo-url>
-cd geometric-animation
+git clone https://github.com/ehsanzareix/Mandala-Flow.git
+cd Mandala-Flow
 ```
 
 2. Install dependencies:
